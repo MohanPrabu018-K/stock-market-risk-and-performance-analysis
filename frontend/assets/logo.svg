@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 48 48" role="img" aria-label="MarketLens logo">
+  <defs>
+    <linearGradient id="bg" x1="4" y1="4" x2="44" y2="44" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#0b1526"/>
+      <stop offset="1" stop-color="#111d33"/>
+    </linearGradient>
+    <linearGradient id="line" x1="10" y1="34" x2="38" y2="12" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#22d3ee"/>
+      <stop offset="1" stop-color="#60a5fa"/>
+    </linearGradient>
+  </defs>
+  <rect x="1.5" y="1.5" width="45" height="45" rx="13" fill="url(#bg)" stroke="#2b3b55" stroke-width="1"/>
+  <circle cx="24" cy="24" r="14.5" fill="none" stroke="#1e3a5f" stroke-width="1"/>
+  <path d="M10.5 32.5 17 27l5 3.5 8.5-9 7-5" fill="none" stroke="url(#line)" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M30.5 16.5h7v7" fill="none" stroke="#60a5fa" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/>
+  <circle cx="17" cy="27" r="2" fill="#22d3ee"/>
+  <circle cx="22" cy="30.5" r="2" fill="#38bdf8"/>
+  <circle cx="30.5" cy="21.5" r="2" fill="#60a5fa"/>
+</svg>
